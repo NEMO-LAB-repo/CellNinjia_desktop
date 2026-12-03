@@ -245,9 +245,9 @@ const char* msgtype_list[3] = {
 
 <div align="center">
 
-### 🎯 **42+ Message Types Across All Protocol Layers**
+### 🎯 **66 Message Types Across All Protocol Layers**
 
-*Comprehensive coverage of the 5G protocol stack*
+*Comprehensive coverage of the 5G NR and LTE protocol stacks*
 
 </div>
 
@@ -283,14 +283,14 @@ const char* msgtype_list[3] = {
 ### 🎪 **Network Compatibility**
 - ✅ **5G SA** (Standalone) - Full support
 - ✅ **5G NSA** (Non-Standalone) - Supported  
-- ✅ **4G LTE** - Available (testing disabled)
+- ✅ **4G LTE** - 24 message types (see the LTE list below)
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>📋 Complete List of All 42 Supported Message Types</b></summary>
+<summary><b>📋 Complete List of the 42 NR5G Message Types</b></summary>
 
 | Index | Message Name | Version |
 |-------|--------------|---------|
@@ -336,6 +336,40 @@ const char* msgtype_list[3] = {
 | 40 | NR5G L2 UL Data PDU | 196611 |
 | 41 | NR5G LL1 FW RX Control AGC | 131072 |
 | 42 | NR5G MAC UL Physical Channel Schedule Report | 196623 |
+
+> ⚠️ **Version Notice**: Pay attention to the version of the data you collect. If versions don't match, it may lead to program errors or incorrect decoding.
+
+</details>
+
+<details>
+<summary><b>📋 Complete List of the 24 LTE Message Types</b></summary>
+
+| Index | Message Name | Version |
+|-------|--------------|---------|
+| 101 | LTE RRC OTA Packet | 16.1.0 |
+| 102 | LTE RLC DL AM Control PDU | 48 |
+| 103 | LTE PDCP DL Data PDU | 53 |
+| 104 | LTE PDCP UL Delay Statistics | 56 |
+| 105 | LTE RRC Supported CA Combos | 41 |
+| 106 | LTE LL1 Serving Cell Measurement Results | 21 |
+| 107 | LTE LL1 PCFICH Decoding Results | 161 |
+| 108 | LTE LL1 RACH TX Report | 161 |
+| 109 | LTE ML1 Random Access Request MSG1 Report | 40 |
+| 110 | LTE ML1 Random Access Response MSG2 Report | 24 |
+| 111 | LTE UE Identification Message MSG3 Report | 40 |
+| 112 | LTE Contention Resolution Message MSG4 Report | 1 |
+| 113 | LTE ML1 DCI Information Report | 48 & 49 |
+| 114 | LTE ML1 GM TX Report | 49 |
+| 115 | LTE ML1 PDSCH Stat Indication | 48 |
+| 116 | LTE ML1 S Criteria Check Procedure | 1 |
+| 117 | LTE ML1 Idle Measurement Request | 1 |
+| 118 | LTE ML1 Serving Cell Measurements And Evaluation | 5 |
+| 119 | LTE ML1 Intra Frequency Cell Reselection Payload | 1 |
+| 120 | LTE ML1 CA Metrics Log Packet | 50 |
+| 121 | LTE ML1 AdvRx IC Cell List | 54 |
+| 122 | LTE ML1 Cell Measurement Results | 41 |
+| 123 | LTE ML1 Serving Cell Information | 2 |
+| 124 | LTE ML1 Common DC Offset | 49 |
 
 > ⚠️ **Version Notice**: Pay attention to the version of the data you collect. If versions don't match, it may lead to program errors or incorrect decoding.
 
