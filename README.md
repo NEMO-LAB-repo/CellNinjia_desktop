@@ -245,7 +245,7 @@ const char* msgtype_list[3] = {
 
 <div align="center">
 
-### 🎯 **66 Message Types Across All Protocol Layers**
+### 🎯 **69 Message Types Across All Protocol Layers**
 
 *Comprehensive coverage of the 5G NR and LTE protocol stacks*
 
@@ -283,14 +283,14 @@ const char* msgtype_list[3] = {
 ### 🎪 **Network Compatibility**
 - ✅ **5G SA** (Standalone) - Full support
 - ✅ **5G NSA** (Non-Standalone) - Supported  
-- ✅ **4G LTE** - 24 message types (see the LTE list below)
+- ✅ **4G LTE** - 26 message types (see the LTE list below)
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>📋 Complete List of the 42 NR5G Message Types</b></summary>
+<summary><b>📋 Complete List of the 43 NR5G Message Types</b></summary>
 
 | Index | Message Name | Version |
 |-------|--------------|---------|
@@ -298,80 +298,88 @@ const char* msgtype_list[3] = {
 | 2 | NR5G NAS MM5G State | 1 |
 | 3 | NR5G NAS Plain Message Container | 1 |
 | 4 | NR5G NAS MM5G NSSAI Info | 1 |
-| 5 | NR5G RRC MIB Info | 1 |
-| 6 | NR5G RRC Serving Cell Info | 4 |
-| 7 | NR5G RRC Configuration Info | 8 |
+| 5 | NR5G RRC MIB Info | 1 & 3 & 131072 |
+| 6 | NR5G RRC Serving Cell Info | 4 & 196608 |
+| 7 | NR5G RRC Configuration Info | 8 & 131072 & 196611 |
 | 8 | NR5G RRC Supported CA Combos | 7 |
-| 9 | NR5G PDCP DL Data Pdu | 6 |
-| 10 | NR5G PDCP DL Rbs Stats | 5 |
-| 11 | NR5G L2 DL Config | 5 |
-| 12 | NR5G RLC DL Stats | 196608 |
+| 9 | NR5G PDCP DL Data Pdu | 6 & 131073 & 196608 |
+| 10 | NR5G PDCP DL Rbs Stats | 5 & 6 |
+| 11 | NR5G L2 DL Config | 5 & 131073 & 196609 |
+| 12 | NR5G RLC DL Stats | 4 & 196608 |
 | 13 | NR5G RLC DL Status PDU | 1 |
 | 14 | NR5G L2 DL DATA PDU | 6 |
-| 15 | NR5G PDCP UL Stats | 9 |
+| 15 | NR5G PDCP UL Stats | 9 & 131074 & 196611 |
 | 16 | NR5G PDCP UL Control Pdu | 196609 |
-| 17 | NR5G RLC UL Stats | 4 |
-| 18 | NR5G L2 UL Config | 5 |
-| 19 | NR5G L2 UL TB | 4 & 196616 |
+| 17 | NR5G RLC UL Stats | 4 & 131072 & 196609 |
+| 18 | NR5G L2 UL Config | 5 & 131073 & 196612 |
+| 19 | NR5G L2 UL TB | 4 & 131073 & 196616 |
 | 20 | NR5G L2 UL BSR | 196611 |
-| 21 | NR5G MAC UL TB Stats | 196609 |
-| 22 | NR5G MAC DCI Info | 131077 & 196617 |
-| 23 | NR5G MAC DL TB Report | 3 |
-| 24 | NR5G MAC PDSCH Status | 5 & 196611|
-| 25 | NR5G MAC PDSCH Stats | 196608 |
-| 26 | NR5G MAC RACH Trigger | 196615 |
-| 27 | NR5G MAC CDRX Events Info | 131073 |
-| 28 | NR5G MAC UCI Information | 2 & 196608 |
-| 29 | NR5G MAC Flow Control | 131073 |
-| 30 | NR5G MAC CSF Report | 131073 & 196613 |
-| 31 | NR5G ML1 Searcher Measurement Database Update Ext | 131081 |
-| 32 | NR5G RRC OTA Packet | 16.6.0 |
-| 33 | NR5G MAC RACH Attempt | 196616 |
-| 34 | NR5G MAC UCI Payload Information | 196608 |
-| 35 | NR5G ML1 Searcher Conn Eval | 131075 |
+| 21 | NR5G MAC UL TB Stats | 131073 & 131074 & 196609 |
+| 22 | NR5G MAC DCI Info | 131077 & 131084 & 196617 |
+| 23 | NR5G MAC DL TB Report | 3 & 131075 & 131077 & 196610 |
+| 24 | NR5G MAC PDSCH Status | 5 & 131077 & 196611 |
+| 25 | NR5G MAC PDSCH Stats | 131074 & 196608 |
+| 26 | NR5G MAC RACH Trigger | 131073 & 196615 |
+| 27 | NR5G MAC CDRX Events Info | 131073 & 131074 & 196613 |
+| 28 | NR5G MAC UCI Information | 2 & 131074 & 196608 |
+| 29 | NR5G MAC Flow Control | 131073 & 196608 |
+| 30 | NR5G MAC CSF Report | 131073 & 131075 & 196613 |
+| 31 | NR5G ML1 Searcher Measurement Database Update Ext | 131079 & 131080 & 131081 |
+| 32 | NR5G RRC OTA Packet | 15.10.0 & 16.6.0 & 17.2.0 |
+| 33 | NR5G MAC RACH Attempt | 131079 & 131081 & 196616 |
+| 34 | NR5G MAC UCI Payload Information | 131072 & 196608 |
+| 35 | NR5G ML1 Searcher Conn Eval | 131073 & 131075 |
 | 36 | NR5G RLC UL Status PDU | 196609 |
 | 37 | NR5G ML1 Antenna Switch Diversity | 131074 |
-| 38 | NR5G LL1 FW Serving FTL | 7 |
+| 38 | NR5G LL1 FW Serving FTL | 7 & 131080 |
 | 39 | NR5G ML1 Search HO Acq Confirm | 131079 |
 | 40 | NR5G L2 UL Data PDU | 196611 |
 | 41 | NR5G LL1 FW RX Control AGC | 131072 |
-| 42 | NR5G MAC UL Physical Channel Schedule Report | 196623 |
+| 42 | NR5G MAC UL Physical Channel Schedule Report | 131083 & 131089 & 196623 |
+| 43 | NR5G ML1 AFC Services | 131074 |
 
 > ⚠️ **Version Notice**: Pay attention to the version of the data you collect. If versions don't match, it may lead to program errors or incorrect decoding.
 
 </details>
 
 <details>
-<summary><b>📋 Complete List of the 24 LTE Message Types</b></summary>
+<summary><b>📋 Complete List of the 26 LTE Message Types</b></summary>
 
 | Index | Message Name | Version |
 |-------|--------------|---------|
-| 101 | LTE RRC OTA Packet | 16.1.0 |
+| 101 | LTE RRC OTA Packet | 16.1.0 (incl. packet header v30) |
 | 102 | LTE RLC DL AM Control PDU | 48 |
-| 103 | LTE PDCP DL Data PDU | 53 |
+| 103 | LTE PDCP DL Data PDU | 53 & 55 |
 | 104 | LTE PDCP UL Delay Statistics | 56 |
 | 105 | LTE RRC Supported CA Combos | 41 |
-| 106 | LTE LL1 Serving Cell Measurement Results | 21 |
+| 106 | LTE LL1 Serving Cell Measurement Results | 21 & 22 |
 | 107 | LTE LL1 PCFICH Decoding Results | 161 |
 | 108 | LTE LL1 RACH TX Report | 161 |
 | 109 | LTE ML1 Random Access Request MSG1 Report | 40 |
 | 110 | LTE ML1 Random Access Response MSG2 Report | 24 |
 | 111 | LTE UE Identification Message MSG3 Report | 40 |
 | 112 | LTE Contention Resolution Message MSG4 Report | 1 |
-| 113 | LTE ML1 DCI Information Report | 48 & 49 |
-| 114 | LTE ML1 GM TX Report | 49 |
-| 115 | LTE ML1 PDSCH Stat Indication | 48 |
+| 113 | LTE ML1 DCI Information Report | 48 & 49 & 50 |
+| 114 | LTE ML1 GM TX Report | 49 & 51 |
+| 115 | LTE ML1 PDSCH Stat Indication | 48 & 50 |
 | 116 | LTE ML1 S Criteria Check Procedure | 1 |
 | 117 | LTE ML1 Idle Measurement Request | 1 |
 | 118 | LTE ML1 Serving Cell Measurements And Evaluation | 5 |
 | 119 | LTE ML1 Intra Frequency Cell Reselection Payload | 1 |
 | 120 | LTE ML1 CA Metrics Log Packet | 50 |
-| 121 | LTE ML1 AdvRx IC Cell List | 54 |
-| 122 | LTE ML1 Cell Measurement Results | 41 |
+| 121 | LTE ML1 AdvRx IC Cell List | 54 & 57 |
+| 122 | LTE ML1 Cell Measurement Results | 41 & 42 |
 | 123 | LTE ML1 Serving Cell Information | 2 |
-| 124 | LTE ML1 Common DC Offset | 49 |
+| 124 | LTE ML1 Common DC Offset | 49 & 50 |
+| 125 | LTE MAC UL Transport Block | 1 |
+| 126 | LTE LL1 PUSCH Tx Report | 161 |
 
 > ⚠️ **Version Notice**: Pay attention to the version of the data you collect. If versions don't match, it may lead to program errors or incorrect decoding.
+> For the LTE messages above, a packet whose version is not listed is skipped with
+> `Unsupported version N for logcode 0xXXXX, not decoded` instead of stopping the decoder.
+> The 2026-12-11 LTE versions (B0A1 v55, B116 v22, B16C v50, B16D v51, B173 v50, B18F v57, B196 v42, B1B2 v50,
+> B0C0 packet header v30) have no QXDM reference text. Their layouts were derived from the previous versions and
+> cross-checks between messages, and a few fields are still printed as `unknownN`. See the library changelog.
 
 </details>
 
@@ -380,6 +388,21 @@ const char* msgtype_list[3] = {
 For a concise, per-message description of purpose and key fields, see
 [`docs/Message_details.md`](docs/Message_details.md). This document serves as an
  overview for the supported NR5G diagnostic messages.
+
+### 📚 Decoding Library Updates
+
+`lib/libcellninjia_asn1.so` is built from `CellNinjia_asn1library-main`. The
+desktop programs load it at run time, so replacing the `.so` updates decoding
+without rebuilding them. The full changelog, verification results, and the list
+of fields that are still unknown are in that library's `readme.md`.
+
+| Date | Change |
+|------|--------|
+| 2026-12-09 | 41 new NR5G versions (`nvd_glue`), NR5G L2 UL TB v131073, NR5G ML1 AFC Services, LTE MAC UL Transport Block, LTE LL1 PUSCH Tx Report, B16C v48 full decode, version guard for LTE |
+| 2026-12-11 | B12A (carrier index 3) and B17F (measurement rule 15) no longer stop the decoder; B181 cell index fixed |
+| 2026-12-11 | New LTE versions: B0A1 v55, B116 v22, B16C v50, B16D v51, B173 v50, B18F v57, B196 v42, B1B2 v50; B0C0 packet header v30 with segmented RRC messages joined |
+
+Earlier library builds are kept in `lib/` as `libcellninjia_asn1.so.bak_before_*`.
 
 ## 🐛 Troubleshooting
 
