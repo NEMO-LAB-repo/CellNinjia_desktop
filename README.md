@@ -245,7 +245,7 @@ const char* msgtype_list[3] = {
 
 <div align="center">
 
-### 🎯 **69 Message Types Across All Protocol Layers**
+### 🎯 **143 Message Types Across All Protocol Layers**
 
 *Comprehensive coverage of the 5G NR and LTE protocol stacks*
 
@@ -283,7 +283,7 @@ const char* msgtype_list[3] = {
 ### 🎪 **Network Compatibility**
 - ✅ **5G SA** (Standalone) - Full support
 - ✅ **5G NSA** (Non-Standalone) - Supported  
-- ✅ **4G LTE** - 26 message types (see the LTE list below)
+- ✅ **4G LTE** - 92 message types (see the LTE list below)
 
 </td>
 </tr>
@@ -343,11 +343,11 @@ const char* msgtype_list[3] = {
 </details>
 
 <details>
-<summary><b>📋 Complete List of the 26 LTE Message Types</b></summary>
+<summary><b>📋 Complete List of the 92 LTE Message Types </b></summary>
 
 | Index | Message Name | Version |
 |-------|--------------|---------|
-| 101 | LTE RRC OTA Packet | 16.1.0 (incl. packet header v30) |
+| 101 | LTE RRC OTA Packet | 16.1.0 |
 | 102 | LTE RLC DL AM Control PDU | 48 |
 | 103 | LTE PDCP DL Data PDU | 53 & 55 |
 | 104 | LTE PDCP UL Delay Statistics | 56 |
@@ -373,13 +373,82 @@ const char* msgtype_list[3] = {
 | 124 | LTE ML1 Common DC Offset | 49 & 50 |
 | 125 | LTE MAC UL Transport Block | 1 |
 | 126 | LTE LL1 PUSCH Tx Report | 161 |
+| 128 | LTE MAC DL Transport Block | 49 & 50 |
+| 129 | LTE RLC DL AM All PDU | 48 |
+| 130 | LTE RLC UL AM All PDU | 1 & 56 |
+| 131 | LTE RRC Serving Cell Info | 3 |
+| 132 | LTE LL1 PDCCH Decoding Results | 163 |
+| 133 | LTE LL1 PUCCH CSF Log | 162 & 163 |
+| 134 | LTE LL1 PUSCH CSF | 163 |
+| 135 | LTE ML1 Serving Cell Meas Response | 1 |
+| 136 | LTE ML1 Connected Mode Neighbor Meas Req/Resp | 1 |
+| 137 | LTE MAC RACH Trigger | 1 |
+| 138 | LTE MAC RACH Attempt | 1 |
+| 139 | LTE MAC UL Tx Statistics | 1 |
+| 140 | LTE RLC DL Config Log packet | 49 & 50 |
+| 141 | LTE RLC DL Statistics | 49 & 50 |
+| 142 | LTE RLC UL Config Log packet | 1 & 59 |
+| 143 | LTE RLC UL Statistics | 1 & 56 |
+| 144 | LTE PDCP DL Statistics | 51 & 52 |
+| 145 | LTE PDCP UL Data PDU | 59 |
+| 146 | LTE PDCP UL Ctrl PDU | 56 |
+| 147 | LTE PDCP UL Statistics | 1 & 59 |
+| 148 | LTE PDCP UL SRB Integrity Data PDU | 1 & 56 |
+| 149 | LTE LL1 PDSCH Demapper Configuration | 144 & 163 |
+| 150 | LTE ML1 Connected Mode LTE Intra-Frequency Measurement Results | 4 & 56 |
+| 151 | LTE ML1 PUSCH Power Control | 48 |
+| 152 | LTE Grant Manager Dedicated Configuration | 5 |
+| 153 | LTE Grant Manager Common Configuration | 40 |
+| 154 | LTE Downlink Common Configuration | 2 |
+| 155 | LTE Uplink Dedicated Configuration | 3 |
+| 156 | LTE ML1 Coex State Info | 2 |
+| 157 | LTE ML1 Inter Frequency Log | 2 |
+| 158 | LTE ML1 Idle Neighbor Cell Measurement Req/Resp | 1 |
+| 159 | LTE ML1 Idle IRAT Measurement Request | 1 |
+| 160 | LTE NAS EMM State | 2 |
+| 161 | LTE PDCP DL SRB Integrity Data PDU | 1 |
+| 162 | LTE PDCP UL Config | 1 |
+| 163 | LTE PDCP UL Cipher Data PDU | 1 |
+| 164 | LTE RRC MIB Message Log Packet | 2 |
+| 165 | LTE NAS ESM Plain OTA Incoming Message | 1 |
+| 166 | LTE NAS ESM Plain OTA Outgoing Message | 1 |
+| 167 | LTE NAS ESM Bearer Context Info | 1 |
+| 168 | LTE NAS EMM Plain OTA Incoming Message | 1 |
+| 169 | LTE NAS EMM Plain OTA Outgoing Message | 1 |
+| 170 | LTE RLC UL AM Control PDU † | 56 |
+| 171 | LTE NAS ESM Security Protected Outgoing Msg † | 1 |
+| 172 | LTE NAS ESM Bearer Context State † | 1 |
+| 173 | LTE NAS EMM Security Protected Incoming Msg † | 1 |
+| 174 | LTE NAS EMM Security Protected Outgoing Msg † | 1 |
+| 175 | LTE ML1 SRS Power Control Report † | 24 |
+| 176 | LTE ML1 GSM Measurements † | 1 |
+| 177 | LTE ML1 TDD Configuration † | 1 |
+| 178 | LTE ML1 IRAT NR Meas Results † | 1 |
+| 179 | LTE MAC Configuration ‡ | 1 |
+| 180 | LTE MAC UL Buffer Status Internal ‡ | 1 |
+| 181 | LTE PDCP DL Config ‡ | 1 |
+| 182 | LTE PDCP DL Ctrl PDU ‡ | 1 |
+| 183 | LTE PDCP DL Cipher Data PDU ‡ | 1 |
+| 184 | LTE PHY Serving Cell COM Loop ‡ | 22 & 41 |
+| 185 | LTE PHY PDSCH Decoding Result ‡ | 24 & 27 & 44 & 105 & 106 & 124 & 125 & 126 & 143 |
+| 186 | LTE PHY PUCCH Tx Report ‡ | 21 & 22 & 43 & 101 & 121 & 142 |
+| 187 | LTE PDCCH PHICH Indication Report ‡ | 5 & 25 & 33 & 34 & 42 |
+| 188 | LTE PUCCH Power Control ‡ | 4 & 24 |
+| 189 | LTE PHY CDMA MEAS ‡ | 1 |
+| 190 | LTE PHY IRAT MDB ‡ | 1 |
+| 191 | LTE PHY RLM Report ‡ | 1 |
+| 192 | LTE PHY System Scan Results ‡ | 2 & 32 |
+| 193 | LTE PHY CDRX Events Info ‡ | 1 & 2 |
+| 194 | LTE PHY BPLMN Cell Request ‡ | 4 |
+| 195 | LTE PHY BPLMN Cell Confirm ‡ | 4 |
+| 200 | LTE NB1 ML1 GM DCI Info ‡ | 3 |
+| 201 | LTE NB1 ML1 GM TX Report ‡ | 2 |
+| 202 | LTE NB1 ML1 GM PDSCH STAT Ind ‡ | 2 |
+| 204 | LTE NB1 ML1 Sum Sys Info ‡ | 1 |
+| 205 | LTE NB1 ML1 Cell Resel ‡ | 4 |
+| 208 | LTE NB1 ML1 Search PBCH Decode ‡ | 1 |
 
 > ⚠️ **Version Notice**: Pay attention to the version of the data you collect. If versions don't match, it may lead to program errors or incorrect decoding.
-> For the LTE messages above, a packet whose version is not listed is skipped with
-> `Unsupported version N for logcode 0xXXXX, not decoded` instead of stopping the decoder.
-> The 2026-12-11 LTE versions (B0A1 v55, B116 v22, B16C v50, B16D v51, B173 v50, B18F v57, B196 v42, B1B2 v50,
-> B0C0 packet header v30) have no QXDM reference text. Their layouts were derived from the previous versions and
-> cross-checks between messages, and a few fields are still printed as `unknownN`. See the library changelog.
 
 </details>
 
@@ -388,21 +457,6 @@ const char* msgtype_list[3] = {
 For a concise, per-message description of purpose and key fields, see
 [`docs/Message_details.md`](docs/Message_details.md). This document serves as an
  overview for the supported NR5G diagnostic messages.
-
-### 📚 Decoding Library Updates
-
-`lib/libcellninjia_asn1.so` is built from `CellNinjia_asn1library-main`. The
-desktop programs load it at run time, so replacing the `.so` updates decoding
-without rebuilding them. The full changelog, verification results, and the list
-of fields that are still unknown are in that library's `readme.md`.
-
-| Date | Change |
-|------|--------|
-| 2026-12-09 | 41 new NR5G versions (`nvd_glue`), NR5G L2 UL TB v131073, NR5G ML1 AFC Services, LTE MAC UL Transport Block, LTE LL1 PUSCH Tx Report, B16C v48 full decode, version guard for LTE |
-| 2026-12-11 | B12A (carrier index 3) and B17F (measurement rule 15) no longer stop the decoder; B181 cell index fixed |
-| 2026-12-11 | New LTE versions: B0A1 v55, B116 v22, B16C v50, B16D v51, B173 v50, B18F v57, B196 v42, B1B2 v50; B0C0 packet header v30 with segmented RRC messages joined |
-
-Earlier library builds are kept in `lib/` as `libcellninjia_asn1.so.bak_before_*`.
 
 ## 🐛 Troubleshooting
 
