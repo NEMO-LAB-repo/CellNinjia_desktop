@@ -283,7 +283,7 @@ const char* msgtype_list[3] = {
 ### 🎪 **Network Compatibility**
 - ✅ **5G SA** (Standalone) - Full support
 - ✅ **5G NSA** (Non-Standalone) - Supported  
-- ✅ **4G LTE** - 92 message types (see the LTE list below)
+- ✅ **4G LTE** - 100 message types (see the LTE list below)
 
 </td>
 </tr>
@@ -343,7 +343,7 @@ const char* msgtype_list[3] = {
 </details>
 
 <details>
-<summary><b>📋 Complete List of the 92 LTE Message Types </b></summary>
+<summary><b>📋 Complete List of the 100 LTE Message Types </b></summary>
 
 | Index | Message Name | Version |
 |-------|--------------|---------|
