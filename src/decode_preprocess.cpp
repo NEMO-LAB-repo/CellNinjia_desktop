@@ -167,6 +167,14 @@ bool get_next_frame(std::string& output_frame, bool& crc_correct)
     current_buffer.erase(0, delim + 1);
     unescape(output_frame);
 
+    // An empty or 1-byte frame has no CRC; skip it, so that decoding goes on with the next frame
+    if (output_frame.size() < 2) {
+        crc_correct = false;
+        if (!output_frame.empty())
+            std::cout << "Frame too short, not decoded" << std::endl;
+        return true;
+    }
+
     
     // data crc
     UINT16 b1 = output_frame[output_frame.size() - 1] & 0xFF;
@@ -280,6 +288,14 @@ void decode()
                 //     outfile << "check is log pass" << std::endl;
                 //     outfile.close();
                 // }
+
+                // 4 bytes in front of the log header, 12 bytes of log header; msg_len counts from the log header
+                if (frame.size() < 16 ||
+                    frame.size() < 4 + (size_t)((frame[4] & 0xFF) | ((frame[5] & 0xFF) << 8)))
+                {
+                    std::cout << "Incomplete log packet, not decoded" << std::endl;
+                    continue;
+                }
 
                 const char *frame_c = frame.c_str();
 

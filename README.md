@@ -372,31 +372,31 @@ const char* msgtype_list[3] = {
 | 123 | LTE ML1 Serving Cell Information | 2 |
 | 124 | LTE ML1 Common DC Offset | 49 & 50 |
 | 125 | LTE MAC UL Transport Block | 1 |
-| 126 | LTE LL1 PUSCH Tx Report | 161 |
+| 126 | LTE LL1 PUSCH Tx Report | 161 & 162 |
 | 128 | LTE MAC DL Transport Block | 49 & 50 |
 | 129 | LTE RLC DL AM All PDU | 48 |
-| 130 | LTE RLC UL AM All PDU | 1 & 56 |
+| 130 | LTE RLC UL AM All PDU | 1 & 56 & 57 |
 | 131 | LTE RRC Serving Cell Info | 3 |
 | 132 | LTE LL1 PDCCH Decoding Results | 163 |
-| 133 | LTE LL1 PUCCH CSF Log | 162 & 163 |
-| 134 | LTE LL1 PUSCH CSF | 163 |
+| 133 | LTE LL1 PUCCH CSF Log | 162 & 163 & 164 |
+| 134 | LTE LL1 PUSCH CSF | 163 & 164 |
 | 135 | LTE ML1 Serving Cell Meas Response | 1 |
 | 136 | LTE ML1 Connected Mode Neighbor Meas Req/Resp | 1 |
 | 137 | LTE MAC RACH Trigger | 1 |
 | 138 | LTE MAC RACH Attempt | 1 |
 | 139 | LTE MAC UL Tx Statistics | 1 |
-| 140 | LTE RLC DL Config Log packet | 49 & 50 |
+| 140 | LTE RLC DL Config Log packet | 49 & 50 & 52 |
 | 141 | LTE RLC DL Statistics | 49 & 50 |
 | 142 | LTE RLC UL Config Log packet | 1 & 59 |
-| 143 | LTE RLC UL Statistics | 1 & 56 |
+| 143 | LTE RLC UL Statistics | 1 & 56 & 57 |
 | 144 | LTE PDCP DL Statistics | 51 & 52 |
-| 145 | LTE PDCP UL Data PDU | 59 |
+| 145 | LTE PDCP UL Data PDU | 59 & 60 |
 | 146 | LTE PDCP UL Ctrl PDU | 56 |
 | 147 | LTE PDCP UL Statistics | 1 & 59 |
 | 148 | LTE PDCP UL SRB Integrity Data PDU | 1 & 56 |
 | 149 | LTE LL1 PDSCH Demapper Configuration | 144 & 163 |
 | 150 | LTE ML1 Connected Mode LTE Intra-Frequency Measurement Results | 4 & 56 |
-| 151 | LTE ML1 PUSCH Power Control | 48 |
+| 151 | LTE ML1 PUSCH Power Control | 48 & 51 |
 | 152 | LTE Grant Manager Dedicated Configuration | 5 |
 | 153 | LTE Grant Manager Common Configuration | 40 |
 | 154 | LTE Downlink Common Configuration | 2 |
@@ -415,38 +415,38 @@ const char* msgtype_list[3] = {
 | 167 | LTE NAS ESM Bearer Context Info | 1 |
 | 168 | LTE NAS EMM Plain OTA Incoming Message | 1 |
 | 169 | LTE NAS EMM Plain OTA Outgoing Message | 1 |
-| 170 | LTE RLC UL AM Control PDU † | 56 |
-| 171 | LTE NAS ESM Security Protected Outgoing Msg † | 1 |
-| 172 | LTE NAS ESM Bearer Context State † | 1 |
-| 173 | LTE NAS EMM Security Protected Incoming Msg † | 1 |
-| 174 | LTE NAS EMM Security Protected Outgoing Msg † | 1 |
-| 175 | LTE ML1 SRS Power Control Report † | 24 |
-| 176 | LTE ML1 GSM Measurements † | 1 |
-| 177 | LTE ML1 TDD Configuration † | 1 |
-| 178 | LTE ML1 IRAT NR Meas Results † | 1 |
-| 179 | LTE MAC Configuration ‡ | 1 |
-| 180 | LTE MAC UL Buffer Status Internal ‡ | 1 |
-| 181 | LTE PDCP DL Config ‡ | 1 |
-| 182 | LTE PDCP DL Ctrl PDU ‡ | 1 |
-| 183 | LTE PDCP DL Cipher Data PDU ‡ | 1 |
-| 184 | LTE PHY Serving Cell COM Loop ‡ | 22 & 41 |
-| 185 | LTE PHY PDSCH Decoding Result ‡ | 24 & 27 & 44 & 105 & 106 & 124 & 125 & 126 & 143 |
-| 186 | LTE PHY PUCCH Tx Report ‡ | 21 & 22 & 43 & 101 & 121 & 142 |
-| 187 | LTE PDCCH PHICH Indication Report ‡ | 5 & 25 & 33 & 34 & 42 |
-| 188 | LTE PUCCH Power Control ‡ | 4 & 24 |
-| 189 | LTE PHY CDMA MEAS ‡ | 1 |
-| 190 | LTE PHY IRAT MDB ‡ | 1 |
-| 191 | LTE PHY RLM Report ‡ | 1 |
-| 192 | LTE PHY System Scan Results ‡ | 2 & 32 |
-| 193 | LTE PHY CDRX Events Info ‡ | 1 & 2 |
-| 194 | LTE PHY BPLMN Cell Request ‡ | 4 |
-| 195 | LTE PHY BPLMN Cell Confirm ‡ | 4 |
-| 200 | LTE NB1 ML1 GM DCI Info ‡ | 3 |
-| 201 | LTE NB1 ML1 GM TX Report ‡ | 2 |
-| 202 | LTE NB1 ML1 GM PDSCH STAT Ind ‡ | 2 |
-| 204 | LTE NB1 ML1 Sum Sys Info ‡ | 1 |
-| 205 | LTE NB1 ML1 Cell Resel ‡ | 4 |
-| 208 | LTE NB1 ML1 Search PBCH Decode ‡ | 1 |
+| 170 | LTE RLC UL AM Control PDU | 56 |
+| 171 | LTE NAS ESM Security Protected Outgoing Msg | 1 |
+| 172 | LTE NAS ESM Bearer Context State | 1 |
+| 173 | LTE NAS EMM Security Protected Incoming Msg | 1 |
+| 174 | LTE NAS EMM Security Protected Outgoing Msg | 1 |
+| 175 | LTE ML1 SRS Power Control Report | 24 |
+| 176 | LTE ML1 GSM Measurements | 1 |
+| 177 | LTE ML1 TDD Configuration | 1 |
+| 178 | LTE ML1 IRAT NR Meas Results | 1 |
+| 179 | LTE MAC Configuration | 1 |
+| 180 | LTE MAC UL Buffer Status Internal | 1 & 48 |
+| 181 | LTE PDCP DL Config | 1 |
+| 182 | LTE PDCP DL Ctrl PDU | 1 |
+| 183 | LTE PDCP DL Cipher Data PDU | 1 |
+| 184 | LTE PHY Serving Cell COM Loop | 22 & 41 |
+| 185 | LTE PHY PDSCH Decoding Result | 24 & 27 & 44 & 105 & 106 & 124 & 125 & 126 & 143 & 168 |
+| 186 | LTE PHY PUCCH Tx Report | 21 & 22 & 43 & 101 & 121 & 142 & 162 |
+| 187 | LTE PDCCH PHICH Indication Report | 5 & 25 & 33 & 34 & 42 & 49 |
+| 188 | LTE PUCCH Power Control | 4 & 24 & 49 |
+| 189 | LTE PHY CDMA MEAS | 1 |
+| 190 | LTE PHY IRAT MDB | 1 |
+| 191 | LTE PHY RLM Report | 1 |
+| 192 | LTE PHY System Scan Results | 2 & 32 & 41 |
+| 193 | LTE PHY CDRX Events Info | 1 & 2 |
+| 194 | LTE PHY BPLMN Cell Request | 4 |
+| 195 | LTE PHY BPLMN Cell Confirm | 4 |
+| 200 | LTE NB1 ML1 GM DCI Info | 3 |
+| 201 | LTE NB1 ML1 GM TX Report | 2 |
+| 202 | LTE NB1 ML1 GM PDSCH STAT Ind | 2 |
+| 204 | LTE NB1 ML1 Sum Sys Info | 1 |
+| 205 | LTE NB1 ML1 Cell Resel | 4 |
+| 208 | LTE NB1 ML1 Search PBCH Decode | 1 |
 
 > ⚠️ **Version Notice**: Pay attention to the version of the data you collect. If versions don't match, it may lead to program errors or incorrect decoding.
 
